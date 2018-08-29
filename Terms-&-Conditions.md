@@ -1,0 +1,3 @@
+If you are using this software it implies that you accept the terms and conditions of this software. If any damage happens to your website or software or company reputation The CruzerSoftware will not be responsible for that nor The fileMagician.
+
+The software should be used in development environment only. However we are continuously trying to find bugs & exploits in the software and resolve it, but there may be unknown issues that may harm your server, so use it cautiously.
